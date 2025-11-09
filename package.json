@@ -1,0 +1,46 @@
+{
+  "name": "demo",
+  "version": "1.0.0",
+  "description": "Production-ready Express proxy server with caching",
+  "main": "index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js",
+    "start:pm2": "pm2 start ecosystem.config.cjs",
+    "stop:pm2": "pm2 stop ecosystem.config.cjs",
+    "restart:pm2": "pm2 restart ecosystem.config.cjs",
+    "logs:pm2": "pm2 logs"
+  },
+  "dependencies": {
+    "apicache": "^1.6.3",
+    "compression": "^1.7.4",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "http-proxy-middleware": "^3.0.5"
+  },
+  "devDependencies": {
+    "pm2": "^5.4.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mukundjha-mj/demo.git"
+  },
+  "keywords": [
+    "express",
+    "proxy",
+    "cache",
+    "production"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mukundjha-mj/demo/issues"
+  },
+  "homepage": "https://github.com/mukundjha-mj/demo#readme"
+}
